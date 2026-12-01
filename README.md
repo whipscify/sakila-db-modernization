@@ -31,9 +31,6 @@ Traditional physical rental schemas (focused on physical stores, staff, and DVD 
 ```text
 sakila-streaming-db/
 ├── README.md                 # Project documentation
-├── docs/
-│   ├── report.pdf            # Full design report & query screenshots
-│   └── erd.png               # Crow's Foot ERD diagram
 └── sql/
     ├── 01_schema_ddl.sql     # DDL for all 18 tables, constraints, and analytic indexes
     ├── 02_sample_data.sql    # Realistic seed data across all entities
